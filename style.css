@@ -1,0 +1,300 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0b;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   LOADER
+=========================== */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+#loader h1{
+    font-size:70px;
+    animation:heartbeat 1s infinite;
+}
+
+#loader h2{
+    margin-top:15px;
+    color:#FFD700;
+    font-family:'Cinzel',serif;
+}
+
+#loader p{
+    margin-top:10px;
+    color:#bbb;
+}
+
+@keyframes heartbeat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+/* ===========================
+   MUSIC BUTTON
+=========================== */
+
+#musicBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#FFD700;
+    color:black;
+    cursor:pointer;
+    font-size:20px;
+    z-index:999;
+    box-shadow:0 0 20px gold;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.75)),
+    url("images/photo1.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.overlay h3{
+    color:#FFD700;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.overlay h1{
+    font-family:'Cinzel',serif;
+    font-size:65px;
+    margin:20px 0;
+}
+
+.overlay p{
+    font-size:20px;
+    margin:10px;
+}
+
+.date{
+    color:#FFD700;
+    font-size:24px;
+}
+
+#giftBtn{
+    margin-top:35px;
+    padding:15px 40px;
+    border:none;
+    border-radius:40px;
+    background:#FFD700;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#giftBtn:hover{
+    transform:scale(1.08);
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:40px;
+    color:#FFD700;
+    margin-bottom:40px;
+    font-family:'Cinzel',serif;
+}
+
+/* ===========================
+   MESSAGE
+=========================== */
+
+.message p{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    line-height:2;
+    font-size:18px;
+    background:rgba(255,255,255,.06);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+/* ===========================
+   GALLERY
+=========================== */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.4s;
+    border:3px solid transparent;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+    border-color:#FFD700;
+}
+
+/* ===========================
+   TIMELINE
+=========================== */
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,.06);
+    padding:25px;
+    border-left:5px solid gold;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    font-size:20px;
+}
+
+/* ===========================
+   COUNTDOWN
+=========================== */
+
+.counter{
+    text-align:center;
+}
+
+#countdown{
+    margin-top:30px;
+    font-size:34px;
+    color:#FFD700;
+    font-weight:bold;
+}
+
+/* ===========================
+   FINAL
+=========================== */
+
+.final{
+    text-align:center;
+}
+
+.final h1{
+    font-size:60px;
+    color:#FFD700;
+    font-family:'Cinzel',serif;
+}
+
+.final p{
+    margin:20px 0 35px;
+    font-size:20px;
+}
+
+#fireworks{
+    padding:16px 40px;
+    background:#FFD700;
+    color:black;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#999;
+    border-top:1px solid #222;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.overlay h1{
+    font-size:38px;
+}
+
+.overlay h3{
+    font-size:18px;
+}
+
+.overlay p{
+    font-size:16px;
+}
+
+section h2{
+    font-size:30px;
+}
+
+.final h1{
+    font-size:40px;
+}
+
+.message p{
+    padding:25px;
+    font-size:16px;
+}
+
+#countdown{
+    font-size:24px;
+}
+}
